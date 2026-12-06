@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* ### Primary */
+  --Green-200: hsl(148, 38%, 91%);
+  --Green-600: hsl(169, 82%, 27%);
+  --Red: hsl(0, 66%, 54%);
+
+  /* ### Neutral */
+  --White: hsl(0, 0%, 100%);
+  --Grey-500: hsl(186, 15%, 59%);
+  --Grey-900: hsl(187, 24%, 22%);
+}
+
+@font-face {
+  font-family: "Karla";
+  src: url("./assets//fonts/Karla-VariableFont_wght.ttf");
+}
+
+body {
+  font-family: "Karla", sans-serif;
+  background-color: var(--Green-200);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
