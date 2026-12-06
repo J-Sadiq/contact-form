@@ -21,6 +21,10 @@
   src: url("./assets//fonts/Karla-VariableFont_wght.ttf");
 }
 
+html {
+  font-size: 62.25%;
+}
+
 body {
   font-family: "Karla", sans-serif;
   background-color: var(--Green-200);
@@ -28,4 +32,102 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
+}
+
+form {
+  padding: 2rem 3rem;
+  font-size: 1.2rem;
+  background-color: var(--White);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin: 8rem auto;
+}
+
+#title {
+  margin-bottom: 1rem;
+  font-size: 2.8rem;
+  font-weight: 500;
+}
+
+.input {
+  height: 3.2rem;
+  width: 100%;
+  padding: 1rem;
+  border-radius: 5px;
+  border: 1px solid var(--Grey-500);
+}
+
+.name-lastName {
+  display: flex;
+  gap: 2rem;
+}
+
+.block-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  color: var(--Grey-900);
+}
+
+#name {
+  width: 24rem;
+}
+
+#last-name {
+  width: 24rem;
+}
+
+.radio-box label {
+  margin-left: 1rem;
+}
+
+.query-box {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.radio-box {
+  width: 100%;
+  height: 3.4rem;
+  border: 1px solid var(--Grey-500);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  padding: 0rem 1rem;
+}
+
+#message {
+  width: 100%;
+  height: 10rem;
+  padding: 1rem;
+}
+
+.check-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-submit {
+  width: 100%;
+  height: 4rem;
+  background-color: var(--Green-600);
+  border-radius: 8px;
+  border: none;
+  color: var(--White);
+}
+
+.error {
+  display: none;
+  margin-top: 0.5rem;
+  margin-left: 0.2rem;
+  color: var(--Red);
+}
+
+.err {
+  border: 1px solid var(--Red);
 }

@@ -2,6 +2,6 @@
 
 --It build with react and Vite
 
-# Conatac-form
+# Contact-form
 
 It is a contact formfor sending messages to admin from user
