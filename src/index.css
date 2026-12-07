@@ -122,7 +122,6 @@ form {
 }
 
 .error {
-  display: none;
   margin-top: 0.5rem;
   margin-left: 0.2rem;
   color: var(--Red);
@@ -130,4 +129,35 @@ form {
 
 .err {
   border: 1px solid var(--Red);
+}
+
+@media (max-width: 620px) {
+  html {
+    font-size: 50%;
+  }
+}
+
+@media (max-width: 500px) {
+  html {
+    font-size: 62.25%;
+  }
+  .name-lastName {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  #name {
+    width: 100%;
+  }
+  #last-name {
+    width: 100%;
+  }
+  .query-box {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .radio-box label {
+    margin-left: 1rem;
+    font-size: 1.2rem;
+  }
 }
